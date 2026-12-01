@@ -20,6 +20,7 @@ depends: []
 #include "libxr_type.hpp"
 #include "message.hpp"
 #include "thread.hpp"
+#include "timebase.hpp"
 
 #define ENCODER_21_MAX_INT ((1u << 21) - 1)
 #define CAN_PACK_ID_ACCL 0
